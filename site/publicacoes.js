@@ -6,6 +6,7 @@ const pageSize = 20;
 const yearSelect = element('ano');
 const chart = element('grafico');
 const workList = element('obras');
+const search = element('busca-publicacoes');
 const more = element('mais');
 const replay = element('reproduzir');
 const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
@@ -16,6 +17,7 @@ const charts = new Map();
 let byYear;
 let selectedYear;
 let shownWorks = 0;
+let matchingWorks = [];
 let metric = 'publicacoes';
 let cumulative = false;
 let playback = null;
@@ -52,8 +54,28 @@ function workItem(work) {
   return item;
 }
 
-function loadWorks() {
+function normalizeSearch(text) {
+  return text.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('pt-BR');
+}
+
+function filterWorks() {
+  const words = normalizeSearch(search.value ?? '').trim().split(/\s+/).filter(Boolean);
   const works = byYear.get(selectedYear).trabalhos;
+  matchingWorks = words.length ? works.filter(work => {
+    const searchable = normalizeSearch([work.titulo, work.doi, ...(work.autores ?? [])].join(' '));
+    return words.every(word => searchable.includes(word));
+  }) : works;
+  workList.replaceChildren();
+  shownWorks = 0;
+  loadWorks();
+}
+
+search.addEventListener('input', () => {
+  if (selectedYear !== undefined) filterWorks();
+});
+
+function loadWorks() {
+  const works = matchingWorks;
   const next = works.slice(shownWorks, shownWorks + pageSize);
   const entries = next.map(workItem);
   workList.append(...entries);
@@ -66,7 +88,9 @@ function loadWorks() {
   more.hidden = shownWorks >= works.length;
   element('status-lista').textContent = works.length
     ? `${formatNumber.format(shownWorks)} de ${formatNumber.format(works.length)} registros exibidos.`
-    : 'Nenhum registro disponível para este ano.';
+    : search.value?.trim()
+      ? 'Nenhuma publicação corresponde à busca neste ano.'
+      : 'Nenhum registro disponível para este ano.';
 }
 
 function selectYear(year, follow = false) {
@@ -84,9 +108,7 @@ function selectYear(year, follow = false) {
   element('publicacoes-destaque').textContent = formatNumber.format(data.publicacoes);
   element('citacoes-destaque').textContent = formatNumber.format(data.citacoes);
   element('ano-lista').textContent = year;
-  workList.replaceChildren();
-  shownWorks = 0;
-  loadWorks();
+  filterWorks();
 }
 
 function followYear(year) {
