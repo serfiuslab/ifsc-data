@@ -32,6 +32,7 @@ def collect_page(cache, work_filter, today, year, page):
         'select': 'id,doi,display_name,type,publication_year,cited_by_count,authorships',
         'per_page': 100,
         'page': page,
+        'sort': 'openalex_id:asc',
     }
     if key := os.environ.get('OPENALEX_API_KEY'):
         params['api_key'] = key
@@ -54,14 +55,23 @@ def collect_page(cache, work_filter, today, year, page):
     return data
 
 def collect_year(cache, work_filter, today, year):
-    first = collect_page(cache, work_filter, today, year, 1)
-    count = first['meta']['count']
-    works = list(first['results'])
-    for page in range(2, math.ceil(count / 100) + 1):
-        works.extend(collect_page(cache, work_filter, today, year, page)['results'])
-    if len(works) != count or len({record['id'] for record in works}) != count:
-        raise ValueError(f'Paginação inconsistente em {year}')
-    print(year, count, flush=True)
+    for attempt in range(3):
+        first = collect_page(cache, work_filter, today, year, 1)
+        count = first['meta']['count']
+        works = list(first['results'])
+        for page in range(2, math.ceil(count / 100) + 1):
+            works.extend(collect_page(cache, work_filter, today, year, page)['results'])
+        if len(works) == count == len({record['id'] for record in works}):
+            print(year, count, flush=True)
+            return
+
+        # OpenAlex may update its index between pages. Retry this year from scratch.
+        for path in cache.glob(f'{year}-*.json'):
+            path.unlink()
+        if attempt < 2:
+            time.sleep(2 ** attempt)
+    raise ValueError(f'Paginação inconsistente em {year}: {len(works)} registros para {count} esperados.')
+
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
