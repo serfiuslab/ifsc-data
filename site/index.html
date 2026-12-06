@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Evolução anual das publicações dos docentes do Instituto de Física de São Carlos, USP.">
+  <title>Publicações dos docentes | IFSC–USP</title>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="estilos.css?v=observatorio">
+  <script defer src="publicacoes.js"></script>
+  <noscript><style>#carregamento { display: none; }</style></noscript>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap brand">
+      <div class="brand-logos">
+        <a href="https://www2.ifsc.usp.br/portal-ifsc/">
+          <img src="assets/ifsc.jpg" width="500" height="114" alt="Instituto de Física de São Carlos">
+        </a>
+        <a href="https://www.usp.br/">
+          <img src="assets/usp.png" width="200" height="150" alt="Universidade de São Paulo">
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="./" aria-current="page">Publicações</a>
+        <a href="observatorio.html">Observatório Científico</a>
+        <a href="ifsc-global.html">IFSC Global</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Produção científica</p>
+        <h1>Publicações dos docentes</h1>
+        <p>Acompanhe a evolução da produção científica dos docentes do IFSC por ano, desde a criação do Instituto em 1994.</p>
+      </div>
+    </div>
+    <div class="wrap main-content">
+      <noscript><p>Ative o JavaScript para explorar a série anual.</p></noscript>
+      <p id="carregamento" role="status">Carregando dados bibliográficos…</p>
+      <section id="serie" aria-labelledby="titulo-serie" hidden>
+        <div class="section-heading">
+          <div>
+            <h2 id="titulo-serie">Evolução anual</h2>
+            <p id="cobertura"></p>
+          </div>
+          <label class="year-label">Ano de publicação
+            <select id="ano"></select>
+          </label>
+        </div>
+        <dl id="destaques" class="highlights" aria-live="polite">
+          <div><dt>Ano selecionado</dt><dd id="ano-destaque"></dd></div>
+          <div><dt>Publicações no ano</dt><dd id="publicacoes-destaque"></dd></div>
+          <div><dt>Citações das publicações</dt><dd id="citacoes-destaque"></dd></div>
+        </dl>
+        <div class="chart-panel">
+          <div class="chart-options">
+            <div class="toggle" role="group" aria-label="Indicador">
+              <button type="button" data-metrica="publicacoes" aria-pressed="true">Publicações</button>
+              <button type="button" data-metrica="citacoes" aria-pressed="false">Citações</button>
+            </div>
+            <div class="toggle" role="group" aria-label="Modo de exibição">
+              <button type="button" data-modo="anual" aria-pressed="true">Por ano</button>
+              <button type="button" data-modo="acumulado" aria-pressed="false">Acumulado</button>
+            </div>
+            <button id="reproduzir" type="button" class="replay">Reproduzir evolução</button>
+          </div>
+          <div class="chart-scroll" id="rolagem" tabindex="0" role="region" aria-label="Gráfico interativo com rolagem horizontal">
+            <div id="grafico" class="chart" role="group" aria-label="Selecionar ano no gráfico"></div>
+          </div>
+          <p class="chart-reading" id="leitura-grafico" aria-live="polite"></p>
+          <p class="chart-note">As citações são totais acumulados das obras agrupadas pelo ano em que foram publicadas.</p>
+        </div>
+        <details class="annual-table">
+          <summary>Consultar valores em tabela</summary>
+          <table>
+            <caption>Publicações e citações por ano de publicação</caption>
+            <thead><tr><th scope="col">Ano</th><th scope="col">Publicações</th><th scope="col">Citações</th></tr></thead>
+            <tbody id="linhas"></tbody>
+          </table>
+        </details>
+      </section>
+      <section id="detalhe" class="year-detail" aria-labelledby="titulo-detalhe" hidden>
+        <h2 id="titulo-detalhe">Publicações de <span id="ano-lista"></span></h2>
+        <p id="status-lista" aria-live="polite"></p>
+        <ol id="obras" class="works"></ol>
+        <button id="mais" type="button" hidden>Carregar mais publicações</button>
+      </section>
+      <section class="method" aria-labelledby="titulo-metodo">
+        <h2 id="titulo-metodo">Metodologia</h2>
+        <p id="metodologia">A série começa em 1994, ano de criação do Instituto. Os dados bibliográficos e as contagens de citações vêm do OpenAlex.</p>
+        <p><a href="https://www2.ifsc.usp.br/portal-ifsc/historico-memorias-ifsc/">Histórico do IFSC</a> · <a href="https://openalex.org/">OpenAlex</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Instituto de Física de São Carlos · Universidade de São Paulo</p>
+      <p><strong>Desenvolvimento:</strong> Prof. Dr. Filipe Camargo Dalmatti Alves Lima ·
+        <a href="https://orcid.org/0000-0001-7062-5450">ORCID 0000-0001-7062-5450</a> ·
+        <a href="https://serfiuslab.github.io/konolab/">Grupo de pesquisa KonoLab</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

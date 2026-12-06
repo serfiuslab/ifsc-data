@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>IFSC Global | IFSC–USP</title>
+  <link rel="stylesheet" href="estilos.css?v=marcas">
+  <link rel="stylesheet" href="global.css">
+  <script type="module" src="global.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap brand">
+      <div class="brand-logos">
+        <a href="https://www2.ifsc.usp.br/portal-ifsc/">
+          <img src="assets/ifsc.jpg" width="500" height="114" alt="Instituto de Física de São Carlos">
+        </a>
+        <a href="https://www.usp.br/">
+          <img src="assets/usp.png" width="200" height="150" alt="Universidade de São Paulo">
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="./">Publicações</a>
+        <a href="observatorio.html">Observatório Científico</a>
+        <a href="ifsc-global.html" aria-current="page">IFSC Global</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Colaboração internacional</p>
+        <h1>IFSC Global</h1>
+        <p>Explore as publicações do IFSC em coautoria internacional desde 1994. Escolha um período e selecione um país para consultar os trabalhos em comum.</p>
+      </div>
+    </div>
+    <div class="wrap main-content">
+      <p id="global-status" role="status">Carregando a série de colaborações…</p>
+      <noscript><p>Ative o JavaScript para explorar o mapa.</p></noscript>
+      <section id="global-painel" aria-labelledby="global-titulo" hidden>
+        <h2 id="global-titulo">Colaborações por país</h2>
+        <div class="global-filtros">
+          <label>Ano inicial <select id="global-inicio"></select></label>
+          <label>Ano final <select id="global-fim"></select></label>
+          <button class="replay" id="global-periodo" type="button">Série completa</button>
+        </div>
+        <dl class="highlights global-destaques" aria-live="polite">
+          <div><dt>Período</dt><dd id="global-anos"></dd></div>
+          <div><dt>Trabalhos internacionais</dt><dd id="global-total"></dd></div>
+          <div><dt>Países e territórios</dt><dd id="global-paises"></dd></div>
+        </dl>
+        <div class="global-layout">
+          <section class="chart-panel global-cartografia" aria-label="Mapa de colaborações">
+            <div id="global-mapa" class="global-mapa"></div>
+            <p id="global-mapa-status" role="status" hidden></p>
+            <div class="global-legenda" id="global-legenda">
+              <div><span>Trabalhos por país</span><div class="global-gradiente" aria-hidden="true"></div>
+                <div class="global-escala"><span>1</span><span id="global-maximo"></span></div>
+              </div>
+              <span class="global-sem-dados">Sem registros</span>
+              <span class="global-origem">Brasil · IFSC</span>
+            </div>
+            <p class="chart-note">A escala se ajusta ao país com mais trabalhos no período. Use a lista ao lado para acessar países e territórios que não aparecem no mapa.</p>
+          </section>
+          <section class="chart-panel global-lista" aria-labelledby="global-lista-titulo">
+            <h3 id="global-lista-titulo">Países e territórios</h3>
+            <label>Consultar trabalhos de <select id="global-pais"></select></label>
+            <p id="global-lista-vazia" hidden>Nenhuma colaboração no período.</p>
+            <ol id="global-ranking"></ol>
+          </section>
+        </div>
+        <section class="year-detail" aria-labelledby="global-resultados-titulo">
+          <div class="section-heading">
+            <div>
+              <h2 id="global-resultados-titulo">Publicações internacionais</h2>
+              <p id="global-resultados-resumo" role="status"></p>
+            </div>
+            <div class="global-exportar">
+              <label>Formato do CSV
+                <select id="global-formato">
+                  <option value="obras">Publicações por país</option>
+                  <option value="anual">Totais por ano e país</option>
+                </select>
+              </label>
+              <button class="replay" id="global-exportar" type="button">Exportar CSV</button>
+            </div>
+          </div>
+          <ol id="global-obras" class="works"></ol>
+          <button class="replay" id="global-mais" type="button" hidden>Carregar mais trabalhos</button>
+        </section>
+      </section>
+      <section class="method" aria-labelledby="titulo-metodo">
+        <h2 id="titulo-metodo">Metodologia</h2>
+        <p>O país da colaboração vem da afiliação registrada de um coautor distinto, sem vínculo registrado com o IFSC naquela obra. Cada obra conta uma vez em cada país parceiro e uma vez no total do período. Uma obra com parceiros em vários países aparece em várias linhas no CSV por publicação.</p>
+        <p>A cobertura depende das afiliações e das autorias disponíveis no OpenAlex. Países sem registros no recorte aparecem em cinza.</p>
+        <p><a href="https://openalex.org/">OpenAlex</a> · <a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Cartografia Natural Earth</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Instituto de Física de São Carlos · Universidade de São Paulo</p>
+      <p><strong>Desenvolvimento:</strong> Prof. Dr. Filipe Camargo Dalmatti Alves Lima ·
+        <a href="https://orcid.org/0000-0001-7062-5450">ORCID 0000-0001-7062-5450</a> ·
+        <a href="https://serfiuslab.github.io/konolab/">Grupo de pesquisa KonoLab</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

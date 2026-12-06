@@ -1,0 +1,55 @@
+name: Atualizar OpenAlex e publicar IFSC
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 06h43 no horário de São Paulo (UTC−3).
+    - cron: '43 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: America/Sao_Paulo
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Atualizar catálogo e colaborações internacionais
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          cache="$RUNNER_TEMP/openalex"
+          day="$(date +%F)"
+          python3 scripts/sincronizar_openalex.py --cache "$cache"
+          python3 scripts/gerar_ifsc_global.py "$cache/$day"
+      - name: Validar bases e arquivos do site
+        run: |
+          python3 scripts/validar_site.py
+          for script in site/*.js; do node --input-type=module --check < "$script"; done
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: pages

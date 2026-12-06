@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <title>Observatório Científico | IFSC–USP</title>
+  <link rel="stylesheet" href="estilos.css?v=observatorio">
+  <link rel="stylesheet" href="observatorio.css">
+  <script type="module" src="observatorio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap brand">
+      <div class="brand-logos">
+        <a href="https://www2.ifsc.usp.br/portal-ifsc/">
+          <img src="assets/ifsc.jpg" width="500" height="114" alt="Instituto de Física de São Carlos">
+        </a>
+        <a href="https://www.usp.br/">
+          <img src="assets/usp.png" width="200" height="150" alt="Universidade de São Paulo">
+        </a>
+      </div>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="./">Publicações</a>
+        <a href="observatorio.html" aria-current="page">Observatório Científico</a>
+        <a href="ifsc-global.html">IFSC Global</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Produção científica</p>
+        <h1>Observatório Científico</h1>
+        <p>Explore quem publica com quem no IFSC. Selecione um docente para ver suas conexões e os trabalhos em coautoria.</p>
+      </div>
+    </div>
+    <div class="wrap main-content">
+      <p id="estado" role="status">Carregando a rede de coautoria…</p>
+      <noscript><p>Ative o JavaScript para explorar a rede.</p></noscript>
+      <section id="observatorio" aria-labelledby="titulo-rede" hidden>
+        <h2 id="titulo-rede">Rede de coautoria</h2>
+        <div class="obs-filtros">
+          <label>Docente <select id="docente"></select></label>
+          <label>Grupo de pesquisa <select id="grupo"></select></label>
+          <label>Ano inicial <select id="inicio"></select></label>
+          <label>Ano final <select id="fim"></select></label>
+          <label>Mínimo de trabalhos por par <select id="minimo"><option>1</option><option>2</option><option>5</option><option>10</option></select></label>
+        </div>
+        <dl class="highlights" aria-live="polite">
+          <div><dt>Docentes no recorte</dt><dd id="total-docentes"></dd></div>
+          <div><dt>Pares em coautoria</dt><dd id="total-pares"></dd></div>
+          <div><dt>Trabalhos em coautoria</dt><dd id="total-trabalhos"></dd></div>
+        </dl>
+        <div class="obs-layout">
+          <div class="chart-panel">
+            <p class="obs-legenda">Cada ponto é um docente. As linhas mais espessas indicam mais trabalhos em comum.</p>
+            <ul class="obs-cores" aria-label="Legenda de cores">
+              <li><i></i> Lista principal</li><li><i></i> Sênior</li><li><i></i> Sem conexão no recorte</li>
+            </ul>
+            <div id="rede" class="obs-rede"></div>
+          </div>
+          <section class="chart-panel obs-detalhe" aria-labelledby="titulo-docente">
+            <h3 id="titulo-docente">Docentes e conexões</h3>
+            <p id="resumo-docente" aria-live="polite"></p>
+            <ul id="colaboradores"></ul>
+          </section>
+        </div>
+        <section id="detalhe-par" class="year-detail" aria-labelledby="titulo-par" hidden>
+          <h2 id="titulo-par" tabindex="-1">Trabalhos em comum</h2>
+          <p id="resumo-par"></p>
+          <ol id="trabalhos-par" class="works"></ol>
+          <button id="mais-trabalhos" class="replay" type="button" hidden>Carregar mais trabalhos</button>
+        </section>
+      </section>
+      <section class="method" aria-labelledby="titulo-metodo">
+        <h2 id="titulo-metodo">Metodologia</h2>
+        <p>Cada conexão exige pelo menos uma publicação da série do IFSC assinada pelos dois docentes. Uma obra com três docentes forma três pares e conta uma só vez no total de trabalhos. Os filtros mantêm os pares cujos dois integrantes atendem ao recorte.</p>
+        <p id="cobertura-observatorio"></p>
+        <p>Os grupos correspondem aos vínculos informados no portal do IFSC na data da consulta. O filtro aplica essa classificação ao período escolhido.</p>
+        <p><a href="https://www2.ifsc.usp.br/portal-ifsc/lista-de-docentes/">Lista de docentes</a> · <a href="https://www2.ifsc.usp.br/portal-ifsc/lista-de-docentes-seniores/">Docentes seniores</a> · <a href="https://openalex.org/">OpenAlex</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Instituto de Física de São Carlos · Universidade de São Paulo</p>
+      <p><strong>Desenvolvimento:</strong> Prof. Dr. Filipe Camargo Dalmatti Alves Lima ·
+        <a href="https://orcid.org/0000-0001-7062-5450">ORCID 0000-0001-7062-5450</a> ·
+        <a href="https://serfiuslab.github.io/konolab/">Grupo de pesquisa KonoLab</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,822 @@
+[
+  {
+    "id": 0,
+    "nome": "Adriano Defini Andricopulo",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 1,
+    "nome": "Aion da Escossia Melo Viana",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/APOEMA - Grupo de Astrofísica de Partículas"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Alberto Tannús",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Alessandro Silva Nascimento",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Ana Paula Ulian de Araújo",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Andre Luis Berteli Ambrosio",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Antonio Carlos Hernandes",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/NACA - Grupo de Nanomateriais e Cerâmicas Avançadas"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Antonio Ricardo Zanatta",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FF - Grupo de Filmes Finos"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Attilio Cucchieri",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FCIA - Grupo de Física Computacional e Instrumentação Aplicada"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Bernhard Joachim Mokross",
+    "categoria": "sênior",
+    "grupos": []
+  },
+  {
+    "id": 10,
+    "nome": "Carlos Antônio Ruggiero",
+    "categoria": "sênior",
+    "grupos": [
+      "FCM/GIASC - Grupo de Inteligência Artificial e Sistemas Complexos"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Carlos José Todero Peixoto (EEL/USP)",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/APOEMA - Grupo de Astrofísica de Partículas"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Cibelle Celestino Silva",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/EHDC - Grupo de Ensino, História e Divulgação das Ciências"
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Claudio José Magon",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Cleber Renato Mendonça",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFO - Grupo de Fotônica"
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Cristina Kurachi",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Daniel Augusto Turolla Vanzella",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Daniel Varela Magalhães",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Débora Gonçalves",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GP - Grupo de Polímeros \"Prof. Bernhard Gross\""
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Diogo de Oliveira Soares Pinto",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GIQ - Grupo de Informação Quântica"
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Diogo Rodrigues Boito",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Eduardo Ernesto Castellano",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Eduardo Ribeiro de Azevêdo",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Emanuel Alves de Lima Henn",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Esmerindo de Sousa Bernardes",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GMM - Grupo de Métodos Matemáticos"
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Euclydes Marega Júnior",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Felipe Sanches Lopez",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/EHDC - Grupo de Ensino, História e Divulgação das Ciências"
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Fernando Fernandes Paiva",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Francisco Castilho Alcaraz",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Francisco Eduardo Gontijo Guimarães",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Geraldo Rodrigues Sartori",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Glaucius Oliva",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Gonzalo Travieso",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GIASC - Grupo de Inteligência Artificial e Sistemas Complexos"
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Gregório Couto Faria",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GP - Grupo de Polímeros \"Prof. Bernhard Gross\""
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Guilherme Matos Sipahi",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FCIA - Grupo de Física Computacional e Instrumentação Aplicada"
+    ]
+  },
+  {
+    "id": 35,
+    "nome": "Hai Guoqiang",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 36,
+    "nome": "Henrik Bradtmüller",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 37,
+    "nome": "Igor Polikarpov",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GBM - Grupo de Biotecnologia Molecular"
+    ]
+  },
+  {
+    "id": 38,
+    "nome": "Ilana Lopes Baratella da Cunha Camargo",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 39,
+    "nome": "Iouri Poussep",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GSE - Grupo de Semicondutores"
+    ]
+  },
+  {
+    "id": 40,
+    "nome": "Jan Frans Willem Slaets",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/FCIA - Grupo de Física Computacional e Instrumentação Aplicada"
+    ]
+  },
+  {
+    "id": 41,
+    "nome": "Jarbas Caiado de Castro Neto",
+    "categoria": "sênior",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 42,
+    "nome": "Javier Alcides Ellena",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 43,
+    "nome": "Jean Claude M'Peko",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/NACA - Grupo de Nanomateriais e Cerâmicas Avançadas"
+    ]
+  },
+  {
+    "id": 44,
+    "nome": "João Renato Carvalho Muniz",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 45,
+    "nome": "José Abel Hoyos Neto",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 46,
+    "nome": "José Carlos Egues de Menezes",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 47,
+    "nome": "José Fabián Schneider",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 48,
+    "nome": "José Fernando Fontanari",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 49,
+    "nome": "José Pedro Andreeta",
+    "categoria": "sênior",
+    "grupos": [
+      "FCM/NACA - Grupo de Nanomateriais e Cerâmicas Avançadas"
+    ]
+  },
+  {
+    "id": 50,
+    "nome": "José Pedro Donoso Gonzalez",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 51,
+    "nome": "Kate Cristina Blanco",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 52,
+    "nome": "Krissia de Zawadzki",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 53,
+    "nome": "Leila Maria Beltramini",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 54,
+    "nome": "Leonardo De Boni",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFO - Grupo de Fotônica"
+    ]
+  },
+  {
+    "id": 55,
+    "nome": "Leonardo Luiz Gomes Ferreira",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 56,
+    "nome": "Leonardo Paulo Maia",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/APOEMA - Grupo de Astrofísica de Partículas"
+    ]
+  },
+  {
+    "id": 57,
+    "nome": "Lidério Citrângulo Ioriatti Júnior",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 58,
+    "nome": "Lino Misoguti",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFO - Grupo de Fotônica"
+    ]
+  },
+  {
+    "id": 59,
+    "nome": "Luciano da Fontoura Costa",
+    "categoria": "sênior",
+    "grupos": [
+      "FCM/GIASC - Grupo de Inteligência Artificial e Sistemas Complexos"
+    ]
+  },
+  {
+    "id": 60,
+    "nome": "Luís Felipe Barbosa Faria Gonçalves",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFO - Grupo de Fotônica"
+    ]
+  },
+  {
+    "id": 61,
+    "nome": "Luis Felipe Santos Mendes",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 62,
+    "nome": "Luis Gustavo Marcassa",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFO - Grupo de Fotônica"
+    ]
+  },
+  {
+    "id": 63,
+    "nome": "Luiz Agostinho Ferreira",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 64,
+    "nome": "Luiz Antônio de Oliveira Nunes",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/ES - Grupo de Espectroscopia de Sólidos"
+    ]
+  },
+  {
+    "id": 65,
+    "nome": "Luiz Nunes de Oliveira",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 66,
+    "nome": "Luiz Vitor de Souza Filho",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/APOEMA - Grupo de Astrofísica de Partículas"
+    ]
+  },
+  {
+    "id": 67,
+    "nome": "Marcelo Alves Barros",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/EHDC - Grupo de Ensino, História e Divulgação das Ciências"
+    ]
+  },
+  {
+    "id": 68,
+    "nome": "Marcos de Oliveira Júnior",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 69,
+    "nome": "Miled Hassan Youssef Moussa",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 70,
+    "nome": "Mônica Tallarico Pupo (FCFRP/USP)",
+    "categoria": "lista principal",
+    "grupos": []
+  },
+  {
+    "id": 71,
+    "nome": "Nelma Regina Segnini Bossolan",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 72,
+    "nome": "Odemir Martinez Bruno",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GIASC - Grupo de Inteligência Artificial e Sistemas Complexos"
+    ]
+  },
+  {
+    "id": 73,
+    "nome": "Osvaldo Novais de Oliveira Junior",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GP - Grupo de Polímeros \"Prof. Bernhard Gross\""
+    ]
+  },
+  {
+    "id": 74,
+    "nome": "Otaciro Rangel Nascimento",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 75,
+    "nome": "Otavio Henrique Thiemann",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 76,
+    "nome": "Patrícia Christina Marques Castilho",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 77,
+    "nome": "Paula Maria Pincela Lins",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GNano - Grupo de Nanomedicina e Nanotoxicologia"
+    ]
+  },
+  {
+    "id": 78,
+    "nome": "Paulo Barbeitas Miranda",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GP - Grupo de Polímeros \"Prof. Bernhard Gross\""
+    ]
+  },
+  {
+    "id": 79,
+    "nome": "Pedro Henrique Suman",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/NACA - Grupo de Nanomateriais e Cerâmicas Avançadas"
+    ]
+  },
+  {
+    "id": 80,
+    "nome": "Philippe Wilhelm Courteille",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 81,
+    "nome": "Rafael Alves Batista",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/APOEMA - Grupo de Astrofísica de Partículas"
+    ]
+  },
+  {
+    "id": 82,
+    "nome": "Rafael Victório Carvalho Guido",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  },
+  {
+    "id": 83,
+    "nome": "Reginaldo de Jesus Napolitano",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GMM - Grupo de Métodos Matemáticos"
+    ]
+  },
+  {
+    "id": 84,
+    "nome": "Renato Vitalino Gonçalves",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/NACA - Grupo de Nanomateriais e Cerâmicas Avançadas"
+    ]
+  },
+  {
+    "id": 85,
+    "nome": "Reynaldo Daniel Pinto",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FCIA - Grupo de Física Computacional e Instrumentação Aplicada"
+    ]
+  },
+  {
+    "id": 86,
+    "nome": "Richard Charles Garratt",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/BBE - Grupo de Biofísica e Biologia Estrutural \"Sérgio Mascarenhas\""
+    ]
+  },
+  {
+    "id": 87,
+    "nome": "Roberto Mendonça Faria",
+    "categoria": "sênior",
+    "grupos": [
+      "FCM/GP - Grupo de Polímeros \"Prof. Bernhard Gross\""
+    ]
+  },
+  {
+    "id": 88,
+    "nome": "Roberto Nicolau Onody",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 89,
+    "nome": "Roland Köberle",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 90,
+    "nome": "Sebastião Pratavieira",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 91,
+    "nome": "Sérgio Carlos Zilio",
+    "categoria": "sênior",
+    "grupos": [
+      "FCM/GFO - Grupo de Fotônica"
+    ]
+  },
+  {
+    "id": 92,
+    "nome": "Sérgio Ricardo Muniz",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 93,
+    "nome": "Tereza Cristina da Rocha Mendes",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 94,
+    "nome": "Thaís Victa Trevisan",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 95,
+    "nome": "Tito José Bonagamba",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/RMN - Grupo de Ressonância Magnética, Espectroscopia e Magnetismo"
+    ]
+  },
+  {
+    "id": 96,
+    "nome": "Tomaz Catunda",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/ES - Grupo de Espectroscopia de Sólidos"
+    ]
+  },
+  {
+    "id": 97,
+    "nome": "Valmor Roberto Mastelaro",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/NACA - Grupo de Nanomateriais e Cerâmicas Avançadas"
+    ]
+  },
+  {
+    "id": 98,
+    "nome": "Valtencir Zucolotto",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GNano - Grupo de Nanomedicina e Nanotoxicologia"
+    ]
+  },
+  {
+    "id": 99,
+    "nome": "Valter Luiz Líbero",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCI/FT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 100,
+    "nome": "Vanderlei Salvador Bagnato",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GO - Grupo de Óptica"
+    ]
+  },
+  {
+    "id": 101,
+    "nome": "Victor Luiz Quito",
+    "categoria": "lista principal",
+    "grupos": [
+      "FCM/GFT - Grupo de Física Teórica"
+    ]
+  },
+  {
+    "id": 102,
+    "nome": "Yvonne Primerano Mascarenhas",
+    "categoria": "sênior",
+    "grupos": [
+      "FCI/GC - Grupo de Cristalografia"
+    ]
+  }
+]
