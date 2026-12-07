@@ -72,3 +72,22 @@ pelo workflow são publicadas como parte do artefato do GitHub Pages.
 Se configurado nas configurações do repositório, o segredo
 `OPENALEX_API_KEY` é usado para as consultas. Sem a chave, o workflow
 usa a cota anônima do OpenAlex.
+
+## Teses e dissertações
+
+A quarta página usa o conjunto `IFSC` da Biblioteca Digital de Teses e
+Dissertações da USP, via OAI-PMH. A série usa a data de defesa desde 1994.
+O gráfico mostra a série completa. A busca por autor, orientador, título
+ou assunto, o tipo de trabalho e o intervalo de anos determinam a lista e
+a exportação CSV. Assuntos são as palavras-chave depositadas. O CSV
+inclui os resumos públicos devolvidos pela fonte, nas versões disponíveis.
+
+Para gerar uma nova coleta, use um diretório de cache novo ou vazio:
+
+```bash
+python3 scripts/coletar_teses_usp.py --cache /tmp/ifsc-teses-usp-AAAA-MM-DD --saida site/teses-dados.json
+```
+
+Os arquivos `teses-resumos-*.json` são gerados ao lado do catálogo e
+carregados sob demanda. O acervo da USP é versionado separadamente da
+atualização diária do OpenAlex.

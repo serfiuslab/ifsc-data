@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Teses e dissertações | IFSC–USP</title>
+  <link rel="stylesheet" href="estilos.css?v=teses">
+  <link rel="stylesheet" href="teses.css">
+  <script type="module" src="teses.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap brand">
+      <div class="brand-logos">
+        <a href="https://www2.ifsc.usp.br/portal-ifsc/"><img src="assets/ifsc.jpg" width="500" height="114" alt="Instituto de Física de São Carlos"></a>
+        <a href="https://www.usp.br/"><img src="assets/usp.png" width="200" height="150" alt="Universidade de São Paulo"></a>
+      </div>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="./">Publicações</a>
+        <a href="observatorio.html">Observatório Científico</a>
+        <a href="ifsc-global.html">IFSC Global</a>
+        <a href="teses.html" aria-current="page">Teses e dissertações</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <div class="hero"><div class="wrap">
+      <p class="eyebrow">Pós-graduação</p>
+      <h1>Teses e dissertações</h1>
+      <p>Consulte os trabalhos de mestrado e doutorado do IFSC depositados na Biblioteca Digital da USP desde 1994.</p>
+    </div></div>
+    <div class="wrap main-content">
+      <p id="tese-status" role="status">Carregando o catálogo…</p>
+      <noscript><style>#tese-status { display: none; }</style><p>Ative o JavaScript para consultar e exportar o catálogo.</p></noscript>
+      <section id="tese-controles" class="chart-panel" aria-labelledby="tese-busca-titulo" hidden>
+        <h2 id="tese-busca-titulo">Buscar e exportar trabalhos</h2>
+        <div class="tese-filtros">
+          <label class="publication-search">Busca
+            <input id="tese-busca" type="search" placeholder="Autor, orientador, título ou assunto">
+          </label>
+          <label class="year-label">Tipo
+            <select id="tese-tipo"><option value="">Todos</option><option value="mestrado">Mestrado</option><option value="doutorado">Doutorado</option></select>
+          </label>
+          <label class="year-label">Ano inicial <select id="tese-inicio"></select></label>
+          <label class="year-label">Ano final <select id="tese-fim"></select></label>
+          <button type="button" class="replay" id="tese-limpar">Limpar filtros</button>
+          <button type="button" class="tese-exportar" id="tese-exportar">Exportar CSV</button>
+        </div>
+        <p class="chart-note">O CSV exporta todos os trabalhos do recorte, com palavras-chave e resumos disponibilizados pela USP.</p>
+        <p id="tese-feedback" role="status"></p>
+        <a href="#tese-resultados">Ver lista de trabalhos</a>
+      </section>
+      <section id="tese-serie" class="year-detail" aria-labelledby="tese-serie-titulo" hidden>
+        <h2 id="tese-serie-titulo">Defesas por ano</h2>
+        <p class="chart-note">O gráfico mostra o acervo completo. Selecione um ano para ajustar o intervalo da busca.</p>
+        <div class="chart-panel">
+          <ul class="tese-legenda"><li>Mestrado</li><li>Doutorado</li></ul>
+          <div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico de defesas com rolagem horizontal">
+            <div id="tese-grafico" class="tese-grafico"></div>
+          </div>
+          <details class="annual-table">
+            <summary>Consultar valores em tabela</summary>
+            <table>
+              <caption>Defesas depositadas por ano e tipo</caption>
+              <thead><tr><th scope="col">Ano</th><th scope="col">Mestrado</th><th scope="col">Doutorado</th></tr></thead>
+              <tbody id="tese-tabela"></tbody>
+            </table>
+          </details>
+        </div>
+      </section>
+      <section id="tese-resultados" class="year-detail" aria-labelledby="tese-resultados-titulo" hidden>
+        <h2 id="tese-resultados-titulo">Trabalhos encontrados</h2>
+        <ol class="works" id="tese-lista"></ol>
+        <button class="replay" id="tese-mais" type="button" hidden>Carregar mais trabalhos</button>
+      </section>
+      <section class="method" aria-labelledby="tese-fonte-titulo">
+        <h2 id="tese-fonte-titulo">Fonte e cobertura</h2>
+        <p>Dados da <a href="https://teses.usp.br/">Biblioteca Digital de Teses e Dissertações da USP</a>, conjunto IFSC. A série usa o ano de defesa informado nos registros. A cobertura depende dos trabalhos depositados na biblioteca, especialmente nos anos mais antigos.</p>
+        <p id="tese-coleta"></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <p>Instituto de Física de São Carlos · Universidade de São Paulo</p>
+    <p><strong>Desenvolvimento:</strong> Prof. Dr. Filipe Camargo Dalmatti Alves Lima ·
+      <a href="https://orcid.org/0000-0001-7062-5450">ORCID 0000-0001-7062-5450</a> ·
+      <a href="https://serfiuslab.github.io/konolab/">Grupo de pesquisa KonoLab</a>
+    </p>
+  </div></footer>
+</body>
+</html>
