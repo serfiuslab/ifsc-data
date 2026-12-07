@@ -33,6 +33,7 @@ jobs:
           day="$(date +%F)"
           python3 scripts/sincronizar_openalex.py --cache "$cache"
           python3 scripts/gerar_ifsc_global.py "$cache/$day"
+          python3 scripts/gerar_metadados_csv.py "$cache/$day"
       - name: Validar bases e arquivos do site
         run: |
           python3 scripts/validar_site.py

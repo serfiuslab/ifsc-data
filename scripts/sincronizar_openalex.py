@@ -29,7 +29,7 @@ def collect_page(cache, work_filter, today, year, page):
         return json.loads(target.read_text())
     params = {
         'filter': f'{work_filter},publication_year:{year},to_publication_date:{today}',
-        'select': 'id,doi,display_name,type,publication_year,cited_by_count,authorships',
+        'select': 'id,doi,display_name,type,publication_year,cited_by_count,authorships,abstract_inverted_index,is_authors_truncated',
         'per_page': 100,
         'page': page,
         'sort': 'openalex_id:asc',

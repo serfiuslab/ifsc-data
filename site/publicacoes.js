@@ -191,6 +191,7 @@ function buildViews(data) {
   element('serie').hidden = false;
   element('detalhe').hidden = false;
   element('carregamento').hidden = true;
+  setupCsv(data.anos);
   followYear(selectedYear);
 }
 
@@ -264,3 +265,78 @@ async function loadData() {
   }
 }
 loadData();
+
+function setupCsv(years) {
+  const start = element('csv-inicio');
+  const end = element('csv-fim');
+  for (const {ano} of years) {
+    for (const select of [start, end]) {
+      const option = node('option', ano);
+      option.value = ano;
+      select.append(option);
+    }
+  }
+  start.value = end.value = selectedYear;
+  start.onchange = () => {
+    if (Number(start.value) > Number(end.value)) end.value = start.value;
+  };
+  end.onchange = () => {
+    if (Number(end.value) < Number(start.value)) start.value = end.value;
+  };
+  element('csv-exportar').onclick = () => exportPublicationsCsv(Number(start.value), Number(end.value));
+  element('exportacao-publicacoes').hidden = false;
+}
+
+function abstractText(index) {
+  const words = [];
+  for (const [word, positions] of Object.entries(index ?? {})) {
+    for (const position of positions) words[position] = word;
+  }
+  return words.join(' ');
+}
+
+function csvCell(value) {
+  const text = String(value ?? '');
+  const safe = /^[\s\x00-\x1f]*[=+@-]|^[\t\r\n]/u.test(text) ? "'" + text : text;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+async function exportPublicationsCsv(start, end) {
+  const button = element('csv-exportar');
+  const status = element('csv-status');
+  const years = [...byYear.values()].filter(row => row.ano >= start && row.ano <= end && row.trabalhos.length);
+  if (!years.length) {
+    status.textContent = 'Nenhuma publicação no intervalo selecionado.';
+    return;
+  }
+  button.disabled = true;
+  status.textContent = 'Preparando o arquivo CSV…';
+  try {
+    const rows = [['ano', 'titulo', 'primeiro_autor', 'coautores', 'docentes_ifsc', 'doi', 'resumo', 'citacoes', 'tipo', 'openalex', 'autoria_truncada']];
+    for (const {ano, trabalhos} of years) {
+      const response = await fetch(`metadados-csv/${ano}.json`);
+      if (!response.ok) throw new Error(`Metadados de ${ano}: HTTP ${response.status}`);
+      const metadata = await response.json();
+      for (const work of trabalhos) {
+        const {autoria, resumo, truncada} = metadata[work.id];
+        rows.push([ano, work.titulo, autoria[0], autoria.slice(1).filter(Boolean).join(' | '),
+          work.autores.join(' | '), work.doi, abstractText(resumo), work.citacoes, work.tipo, work.id, truncada ? 'sim' : 'não']);
+      }
+    }
+    const csv = '\uFEFF' + rows.map(row => row.map(csvCell).join(';')).join('\r\n') + '\r\n';
+    const url = URL.createObjectURL(new Blob([csv], {type: 'text/csv;charset=utf-8'}));
+    const link = node('a');
+    link.href = url;
+    link.download = start === end ? `ifsc-publicacoes-${start}.csv` : `ifsc-publicacoes-${start}-${end}.csv`;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    status.textContent = `${formatNumber.format(rows.length - 1)} publicações exportadas.`;
+  } catch (error) {
+    console.error(error);
+    status.textContent = 'Não foi possível carregar os metadados do intervalo. Tente novamente.';
+  } finally {
+    button.disabled = false;
+  }
+}

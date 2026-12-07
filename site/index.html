@@ -8,7 +8,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="estilos.css?v=busca">
-  <script defer src="publicacoes.js?v=busca"></script>
+  <script defer src="publicacoes.js?v=csv"></script>
   <noscript><style>#carregamento { display: none; }</style></noscript>
 </head>
 <body>
@@ -82,6 +82,17 @@
             <tbody id="linhas"></tbody>
           </table>
         </details>
+      </section>
+      <section id="exportacao-publicacoes" class="year-detail" aria-labelledby="titulo-exportacao" hidden>
+        <h2 id="titulo-exportacao">Exportar publicações</h2>
+        <p>Escolha um intervalo de anos. Para exportar um único ano, selecione o mesmo ano nos dois campos.</p>
+        <div class="section-heading">
+          <label class="year-label">Ano inicial <select id="csv-inicio"></select></label>
+          <label class="year-label">Ano final <select id="csv-fim"></select></label>
+          <button type="button" class="replay" id="csv-exportar">Exportar CSV</button>
+        </div>
+        <p class="chart-note">O CSV inclui títulos, autores, coautores, DOI e resumos disponíveis no OpenAlex. O intervalo inclui todas as publicações do catálogo, independentemente da busca abaixo.</p>
+        <p id="csv-status" role="status"></p>
       </section>
       <section id="detalhe" class="year-detail" aria-labelledby="titulo-detalhe" hidden>
         <h2 id="titulo-detalhe">Publicações de <span id="ano-lista"></span></h2>
