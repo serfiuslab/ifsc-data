@@ -41,15 +41,33 @@
     <div class="wrap main-content">
       <noscript><p>Ative o JavaScript para explorar a série anual.</p></noscript>
       <p id="carregamento" role="status">Carregando dados bibliográficos…</p>
+      <section id="exportacao-publicacoes" class="chart-panel" aria-labelledby="titulo-exportacao" hidden>
+        <h2 id="titulo-exportacao">Buscar e exportar publicações</h2>
+        <div class="section-heading">
+        <label class="publication-search">Filtrar publicações do ano
+          <input id="busca-publicacoes" type="search" placeholder="Título, docente ou DOI" aria-controls="obras">
+        </label>
+          <label class="year-label">Ano de publicação
+            <select id="ano"></select>
+          </label>
+          <a href="#detalhe">Ver lista de publicações</a>
+        </div>
+        <h3>Exportar por período</h3>
+        <p>Escolha um intervalo de anos. Para exportar um único ano, selecione o mesmo ano nos dois campos.</p>
+        <div class="section-heading">
+          <label class="year-label">Ano inicial <select id="csv-inicio"></select></label>
+          <label class="year-label">Ano final <select id="csv-fim"></select></label>
+          <button type="button" class="replay" id="csv-exportar">Exportar CSV</button>
+        </div>
+        <p class="chart-note">O CSV inclui títulos, autores, coautores, DOI e resumos disponíveis no OpenAlex. O intervalo inclui todas as publicações do catálogo, independentemente da busca por texto.</p>
+        <p id="csv-status" role="status"></p>
+      </section>
       <section id="serie" aria-labelledby="titulo-serie" hidden>
         <div class="section-heading">
           <div>
             <h2 id="titulo-serie">Evolução anual</h2>
             <p id="cobertura"></p>
           </div>
-          <label class="year-label">Ano de publicação
-            <select id="ano"></select>
-          </label>
         </div>
         <dl id="destaques" class="highlights" aria-live="polite">
           <div><dt>Ano selecionado</dt><dd id="ano-destaque"></dd></div>
@@ -83,22 +101,8 @@
           </table>
         </details>
       </section>
-      <section id="exportacao-publicacoes" class="year-detail" aria-labelledby="titulo-exportacao" hidden>
-        <h2 id="titulo-exportacao">Exportar publicações</h2>
-        <p>Escolha um intervalo de anos. Para exportar um único ano, selecione o mesmo ano nos dois campos.</p>
-        <div class="section-heading">
-          <label class="year-label">Ano inicial <select id="csv-inicio"></select></label>
-          <label class="year-label">Ano final <select id="csv-fim"></select></label>
-          <button type="button" class="replay" id="csv-exportar">Exportar CSV</button>
-        </div>
-        <p class="chart-note">O CSV inclui títulos, autores, coautores, DOI e resumos disponíveis no OpenAlex. O intervalo inclui todas as publicações do catálogo, independentemente da busca abaixo.</p>
-        <p id="csv-status" role="status"></p>
-      </section>
       <section id="detalhe" class="year-detail" aria-labelledby="titulo-detalhe" hidden>
         <h2 id="titulo-detalhe">Publicações de <span id="ano-lista"></span></h2>
-        <label class="publication-search">Filtrar publicações do ano
-          <input id="busca-publicacoes" type="search" placeholder="Título, docente ou DOI" aria-controls="obras">
-        </label>
         <p id="status-lista" aria-live="polite"></p>
         <ol id="obras" class="works"></ol>
         <button id="mais" type="button" hidden>Carregar mais publicações</button>
